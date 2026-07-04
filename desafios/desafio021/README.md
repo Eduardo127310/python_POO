@@ -21,7 +21,7 @@ O objetivo é criar uma classe `Pen` responsável por gerenciar a **cor** e o **
   - Uso dos métodos `.strip()` e `.lower()` para padronizar a cor informada pelo usuário, removendo espaços e uniformizando letras maiúsculas e minúsculas.
 
 - **Mapeamento de Cores**
-  - Utilização de um dicionário ou de `match/case` para converter os nomes das cores em português para os valores aceitos pela biblioteca `rich`.
+  - Utilização de um dicionário para converter os nomes das cores em português para os valores aceitos pela biblioteca `rich`.
 
 - **Métodos de Instância e Controle de Estado**
   - Implementação de métodos para alterar o estado da caneta, como `uncork()` (`destampar()`).

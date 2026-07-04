@@ -40,7 +40,7 @@ O objetivo é criar uma classe responsável por gerenciar os estados da televis�
   - Validação para permitir alterações de canal e volume somente quando a televisão estiver ligada.
 
 - **Mapeamento de Comandos**
-  - Utilização de estruturas condicionais ou `match/case` para associar os comandos digitados pelo usuário às funcionalidades do controle remoto.
+  - Utilização de estruturas condicionais para associar os comandos digitados pelo usuário às funcionalidades do controle remoto.
 
 - **Integração com Bibliotecas Externas**
   - Uso da biblioteca `rich` para melhorar a apresentação da interface no terminal.
