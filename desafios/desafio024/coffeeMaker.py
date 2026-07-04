@@ -41,15 +41,3 @@ class Milk(HotDrink):
     def serve(self):
         print("[white]3. [white]Servindo na caneca grande, já com café.[/]")
 
-
-def main():
-    c=Coffe()
-    c.prepare()
-    t=Tea()
-    t.prepare()
-    m=Milk()
-    m.prepare()
-
-
-if __name__ == "__main__":
-    main()
