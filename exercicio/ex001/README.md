@@ -1,4 +1,4 @@
-v# Exercício 001: Introdução à Programação Orientada a Objetos
+# Exercício 001: Introdução à Programação Orientada a Objetos
 
 ## Sobre o Exercício
 Este projeto foi desenvolvido sob a orientação do professor Gustavo Guanabara na Aula 04 do curso de Python POO. O objetivo principal foi a implementação prática da primeira classe e a criação de objetos, consolidando o conceito de que objetos operam como estruturas que integram dados e funcionalidades de forma coordenada.
