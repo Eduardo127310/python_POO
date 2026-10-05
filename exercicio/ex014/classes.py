@@ -1,0 +1,27 @@
+from functools import singledispatchmethod
+
+class Analyzer:
+    
+    def __init__(self):
+        pass
+
+
+    @singledispatchmethod
+    def analyze(self,valor):
+        print(f"Não foi possivel analisar o valor {valor}")
+
+    @analyze.register
+    def _(self,valor:int):
+        print(f"{valor} é um número Inteiro")
+
+    @analyze.register
+    def _(self,valor:str):
+        print(f"'{valor}' é uma cadeia de caracteres")
+
+    @analyze.register
+    def _(self,valor: float):
+        print(f"{valor} é um numero com ponto flutuante (Real)")
+        
+    @analyze.register
+    def _(self,valor:tuple|list|dict):
+        print(f"{valor} é uma coleção de dados ")
